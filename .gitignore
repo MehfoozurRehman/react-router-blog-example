@@ -6,5 +6,5 @@ node_modules
 *.tsbuildinfo
 .gitignore
 
+.env*
 !.env.example
-config.bat
